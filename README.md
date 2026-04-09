@@ -39,13 +39,6 @@ I am a multifaceted developer and engineer based in Istanbul, bridging the gap b
 - 🗺️ **[Dynamic Isochrone Accessibility Mapping](https://github.com/bederd/Isochrone-Accessibility-Mapping):** Developed a dynamic web application powered by a local OpenTripPlanner instance to compute multi-modal transit networks and interactive travel-time polygons.
 - 📈 **[Bitcoin Price Prediction / Fintech Trading](https://github.com/bederd/bitcoin-ai-pivot-analyzer):** Developed a Machine Learning model to identify support and resistance levels for my thesis, focusing on algorithmic trading strategies.
 
----
-
-### 📈 GitHub Stats
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=bederd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Bedirhan's Stats" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bederd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" height="150" />
-</p>
 
 ---
 
