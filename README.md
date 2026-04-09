@@ -9,7 +9,6 @@ I am a multifaceted developer and engineer based in Istanbul, bridging the gap b
 ### 🚀 Quick Glance
 - 🎓 **B.Sc. Industrial Engineering** (Eskisehir Osmangazi University)
 - 🎓 **B.Sc. Management Information Systems** (Marmara University - Ongoing)
-- 💡 **Co-founder** of an AI-based audio generation startup (2023)
 - 🏀 **Athlete:** University Basketball & Volleyball team member
 
 ---
