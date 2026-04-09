@@ -37,7 +37,7 @@ I am a multifaceted developer and engineer based in Istanbul, bridging the gap b
 - 🤖 **[Autonomous Media Agency (Auto-Shorts Generator)](https://github.com/bederd/auto-shorts-generator):** Architected an enterprise-grade Multi-Agent system that curates Google Trends to produce viral short videos autonomously, reducing manual workflows by 90%.
 - 🎵 **[Harmonic AI (Smart Chord Analyzer SaaS)](https://github.com/bederd/chord-analyzer):** Built an ultra-fast, microservice architecture SaaS application using Next.js and FastAPI (Librosa DSP) that extracts musical chords from audio files with millisecond accuracy.
 - 🗺️ **[Dynamic Isochrone Accessibility Mapping](https://github.com/bederd/Isochrone-Accessibility-Mapping):** Developed a dynamic web application powered by a local OpenTripPlanner instance to compute multi-modal transit networks and interactive travel-time polygons.
-- 📈 **Bitcoin Price Prediction / Fintech Trading:** Developed a Machine Learning model to identify support and resistance levels for my thesis, focusing on algorithmic trading strategies.
+- 📈 **[Bitcoin Price Prediction / Fintech Trading](https://github.com/bederd/bitcoin-ai-pivot-analyzer):** Developed a Machine Learning model to identify support and resistance levels for my thesis, focusing on algorithmic trading strategies.
 
 ---
 
