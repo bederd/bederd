@@ -45,4 +45,3 @@ I am a multifaceted developer and engineer based in Istanbul, bridging the gap b
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bedirhan-erdoğan-040149329/) 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bedirhanerrd4@gmail.com)
 
-*“Efficiency is doing things right; effectiveness is doing the right things.”*
