@@ -1,47 +1,11 @@
-# Hi there, I'm Bedirhan 👋
+### Bedirhan Erdoğan
 
-### Industrial Engineer & MIS Student | Software Architect | AI & Data Solutions
+Industrial Engineer in Istanbul. Studying German-track MIS (Wirtschaftsinformatik) at Marmara University and working in software analysis at Marmara BIDB.
 
-I am a multifaceted developer and engineer based in Istanbul, bridging the gap between **Industrial Engineering** efficiency and **Management Information Systems** agility. My focus lies at the intersection of AI-Agentic Workflows, Data Engineering, and full-stack software architecture.
+Most repos here started as operational or study problems I wanted to test in code: rule-checked RAG search, POS cash-flow modeling, offline exam prep, and workflow automation. Before BIDB, I built a startup web platform end-to-end, from UI flows to Next.js, FastAPI, and payment integration.
 
----
+Stack: TypeScript (Next.js, React Native), Python (FastAPI, Pandas, Scikit-learn), SQL, Docker.
 
-### 🚀 Quick Glance
-- 🎓 **B.Sc. Industrial Engineering** (Eskisehir Osmangazi University)
-- 🎓 **B.Sc. Management Information Systems** (Marmara University - Ongoing)
-- 🏀 **Athlete:** University Basketball & Volleyball team member
+Outside work and classes, I play university basketball and volleyball and spend time with the guitar.
 
----
-
-### 🛠 Tech Stack & Skills
-
-**AI & Data Engineering:**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-
-**Web & Software Architecture:**
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
----
-
-### 📊 Portfolio Highlights
-
-- 🤖 **[Autonomous Media Agency (Auto-Shorts Generator)](https://github.com/bederd/auto-shorts-generator):** Architected an enterprise-grade Multi-Agent system that curates Google Trends to produce viral short videos autonomously, reducing manual workflows by 90%.
-- 🎵 **[Harmonic AI (Smart Chord Analyzer SaaS)](https://github.com/bederd/chord-analyzer):** Built an ultra-fast, microservice architecture SaaS application using Next.js and FastAPI (Librosa DSP) that extracts musical chords from audio files with millisecond accuracy.
-- 🗺️ **[Dynamic Isochrone Accessibility Mapping](https://github.com/bederd/Isochrone-Accessibility-Mapping):** Developed a dynamic web application powered by a local OpenTripPlanner instance to compute multi-modal transit networks and interactive travel-time polygons.
-- 📈 **[Bitcoin Price Prediction / Fintech Trading](https://github.com/bederd/bitcoin-ai-pivot-analyzer):** Developed a Machine Learning model to identify support and resistance levels for my thesis, focusing on algorithmic trading strategies.
-
-
----
-
-### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bedirhan-erdoğan-040149329/) 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bedirhanerrd4@gmail.com)
-
+İstanbul | [LinkedIn](https://www.linkedin.com/in/bedirhan-erdo%C4%9Fan-040149329) | [bedirhanerrd4@gmail.com](mailto:bedirhanerrd4@gmail.com)
