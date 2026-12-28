@@ -8,4 +8,4 @@ Stack: TypeScript (Next.js, React Native), Python (FastAPI, Pandas, Scikit-learn
 
 Outside work and classes, I play university basketball and volleyball and spend time with the guitar.
 
-İstanbul | [LinkedIn](https://www.linkedin.com/in/bedirhan-erdo%C4%9Fan-040149329) | [bedirhanerrd4@gmail.com](mailto:bedirhanerrd4@gmail.com)
+İstanbul | [LinkedIn](https://www.linkedin.com/in/bedirhanerdogan/) | [bedirhanerrd4@gmail.com](mailto:bedirhanerrd4@gmail.com)
