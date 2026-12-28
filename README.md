@@ -1,6 +1,6 @@
 ### Bedirhan Erdoğan
 
-Industrial Engineer in Istanbul. Studying German-track MIS (Wirtschaftsinformatik) at Marmara University and working in software analysis at Marmara University Department of IT.
+Industrial Engineer in Istanbul. Studying MIS (Wirtschaftsinformatik) at Marmara University and working in software analysis at Marmara University Department of IT.
 
 
 Stack: TypeScript (Next.js, React Native), Python (FastAPI, Pandas, Scikit-learn), SQL, Docker.
